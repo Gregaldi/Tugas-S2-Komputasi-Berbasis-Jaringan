@@ -4,13 +4,14 @@ Contoh ini memindahkan simulasi broker-worker pada tugas socket ke Celery. Produ
 
 ## Persiapan
 
-Kebutuhan: Python 3.10+ dan Docker Compose.
+Kebutuhan: Python 3.10+ dan Docker Compose. Jika menggunakan Colima, jalankan Colima sebelum menyalakan layanan Docker.
 
 ```bash
 cd ~/Downloads/celery-kbj
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
+colima start
 docker compose up -d
 ```
 
